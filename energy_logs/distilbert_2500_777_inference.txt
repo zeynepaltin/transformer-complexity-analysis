@@ -1,0 +1,902 @@
+Machine model: Mac14,9
+OS version: 26B131
+Boot arguments: 
+Boot time: Sun Nov 15 10:53:49 2026
+
+
+
+*** Sampled system activity (Tue Dec  8 01:36:53 2026 +0300) (505.63ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 939 MHz
+E-Cluster HW active residency: 100.00% (912 MHz:  96% 1284 MHz: 3.1% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.0%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 933 MHz
+CPU 0 active residency:  72.03% (912 MHz:  69% 1284 MHz: 2.2% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .46%)
+CPU 0 idle residency:  27.97%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 938 MHz
+CPU 1 active residency:  70.88% (912 MHz:  68% 1284 MHz: 2.5% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .62%)
+CPU 1 idle residency:  29.12%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 936 MHz
+CPU 2 active residency:  64.70% (912 MHz:  62% 1284 MHz: 2.4% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .44%)
+CPU 2 idle residency:  35.30%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 938 MHz
+CPU 3 active residency:  60.62% (912 MHz:  58% 1284 MHz: 1.7% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .62%)
+CPU 3 idle residency:  39.38%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 4%
+P0-Cluster HW active frequency: 3281 MHz
+P0-Cluster HW active residency:   2.43% (702 MHz: .11% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .00% 3360 MHz: .05% 3408 MHz: 2.3% 3504 MHz: .00%)
+P0-Cluster idle residency:   3.47%
+P0-Cluster down residency:  94.10%
+CPU 4 frequency: 0 MHz
+CPU 4 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 4 idle residency:   3.66%
+CPU 4 down residency:  96.34%
+CPU 5 frequency: 0 MHz
+CPU 5 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 5 idle residency:   3.65%
+CPU 5 down residency:  96.35%
+CPU 6 frequency: 0 MHz
+CPU 6 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 6 idle residency:   3.80%
+CPU 6 down residency:  96.20%
+
+P1-Cluster Online: 100%
+P1-Cluster HW active frequency: 3314 MHz
+P1-Cluster HW active residency:  48.45% (702 MHz: .25% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz: 1.9% 2868 MHz: 2.2% 3000 MHz: 1.0% 3132 MHz: 1.5% 3264 MHz: 3.2% 3360 MHz: 2.2% 3408 MHz:  36% 3504 MHz:   0%)
+P1-Cluster idle residency:  51.55%
+P1-Cluster down residency:   0.00%
+CPU 7 frequency: 3385 MHz
+CPU 7 active residency:  19.34% (702 MHz: .24% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz: .90% 2868 MHz: .83% 3000 MHz: .07% 3132 MHz: .86% 3264 MHz: .08% 3360 MHz: .16% 3408 MHz: .11% 3504 MHz:  16%)
+CPU 7 idle residency:  80.66%
+CPU 7 down residency:   0.00%
+CPU 8 frequency: 3331 MHz
+CPU 8 active residency:   4.19% (702 MHz: .16% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz: .05% 2868 MHz: .07% 3000 MHz: .01% 3132 MHz: .48% 3264 MHz: .05% 3360 MHz:   0% 3408 MHz: .04% 3504 MHz: 3.3%)
+CPU 8 idle residency:  95.81%
+CPU 8 down residency:   0.00%
+CPU 9 frequency: 3499 MHz
+CPU 9 active residency:   2.74% (702 MHz: .00% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz: .00% 2868 MHz: .01% 3000 MHz:   0% 3132 MHz: .01% 3264 MHz: .00% 3360 MHz:   0% 3408 MHz: .01% 3504 MHz: 2.7%)
+CPU 9 idle residency:  97.26%
+CPU 9 down residency:   0.00%
+
+CPU Power: 1242 mW
+GPU Power: 18215 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19457 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:53 2026 +0300) (505.89ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 947 MHz
+E-Cluster HW active residency: 100.00% (912 MHz:  97% 1284 MHz: 1.6% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.9%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 950 MHz
+CPU 0 active residency:  66.79% (912 MHz:  64% 1284 MHz: 1.1% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.4%)
+CPU 0 idle residency:  33.21%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 953 MHz
+CPU 1 active residency:  62.89% (912 MHz:  60% 1284 MHz: 1.0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.5%)
+CPU 1 idle residency:  37.11%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 948 MHz
+CPU 2 active residency:  57.64% (912 MHz:  56% 1284 MHz: .72% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.2%)
+CPU 2 idle residency:  42.36%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 949 MHz
+CPU 3 active residency:  52.14% (912 MHz:  50% 1284 MHz: .92% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.0%)
+CPU 3 idle residency:  47.86%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 7%
+P0-Cluster HW active frequency: 2213 MHz
+P0-Cluster HW active residency:   0.52% (702 MHz: .23% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz: .29% 3504 MHz:   0%)
+P0-Cluster idle residency:   5.03%
+P0-Cluster down residency:  94.45%
+CPU 4 frequency: 0 MHz
+CPU 4 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 4 idle residency:   5.11%
+CPU 4 down residency:  94.89%
+CPU 5 frequency: 0 MHz
+CPU 5 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 5 idle residency:   5.10%
+CPU 5 down residency:  94.90%
+CPU 6 frequency: 0 MHz
+CPU 6 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 6 idle residency:   5.12%
+CPU 6 down residency:  94.88%
+
+P1-Cluster Online: 100%
+P1-Cluster HW active frequency: 3216 MHz
+P1-Cluster HW active residency:  46.82% (702 MHz: .26% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz: 1.7% 2400 MHz: 1.6% 2568 MHz: 2.2% 2724 MHz:   0% 2868 MHz: 3.8% 3000 MHz:   0% 3132 MHz: 2.2% 3264 MHz: .26% 3360 MHz: 3.5% 3408 MHz:  31% 3504 MHz:   0%)
+P1-Cluster idle residency:  53.18%
+P1-Cluster down residency:   0.00%
+CPU 7 frequency: 3237 MHz
+CPU 7 active residency:  16.33% (702 MHz: .32% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz: .07% 2400 MHz: .96% 2568 MHz: 1.7% 2724 MHz:   0% 2868 MHz: .43% 3000 MHz:   0% 3132 MHz: .99% 3264 MHz:   0% 3360 MHz: .55% 3408 MHz:   0% 3504 MHz:  11%)
+CPU 7 idle residency:  83.67%
+CPU 7 down residency:   0.00%
+CPU 8 frequency: 3378 MHz
+CPU 8 active residency:   8.14% (702 MHz: .06% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz: .05% 2568 MHz: .07% 2724 MHz:   0% 2868 MHz: .06% 3000 MHz:   0% 3132 MHz: 1.9% 3264 MHz:   0% 3360 MHz: .03% 3408 MHz:   0% 3504 MHz: 6.0%)
+CPU 8 idle residency:  91.86%
+CPU 8 down residency:   0.00%
+CPU 9 frequency: 3426 MHz
+CPU 9 active residency:   1.70% (702 MHz: .02% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz: .00% 2724 MHz:   0% 2868 MHz: .01% 3000 MHz:   0% 3132 MHz: .22% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.5%)
+CPU 9 idle residency:  98.30%
+CPU 9 down residency:   0.00%
+
+CPU Power: 1313 mW
+GPU Power: 18502 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19815 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:54 2026 +0300) (506.06ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 1148 MHz
+E-Cluster HW active residency: 100.00% (912 MHz:  76% 1284 MHz: 7.8% 1752 MHz: 4.7% 2004 MHz: 3.1% 2256 MHz:   0% 2424 MHz: 8.8%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 1164 MHz
+CPU 0 active residency:  84.71% (912 MHz:  63% 1284 MHz: 6.8% 1752 MHz: 4.2% 2004 MHz: 3.0% 2256 MHz:   0% 2424 MHz: 8.0%)
+CPU 0 idle residency:  15.29%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 1173 MHz
+CPU 1 active residency:  84.78% (912 MHz:  62% 1284 MHz: 7.1% 1752 MHz: 4.2% 2004 MHz: 3.0% 2256 MHz:   0% 2424 MHz: 8.4%)
+CPU 1 idle residency:  15.22%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 1170 MHz
+CPU 2 active residency:  83.57% (912 MHz:  61% 1284 MHz: 7.2% 1752 MHz: 4.3% 2004 MHz: 3.1% 2256 MHz:   0% 2424 MHz: 7.9%)
+CPU 2 idle residency:  16.43%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 1193 MHz
+CPU 3 active residency:  77.83% (912 MHz:  56% 1284 MHz: 6.6% 1752 MHz: 4.1% 2004 MHz: 3.1% 2256 MHz:   0% 2424 MHz: 8.3%)
+CPU 3 idle residency:  22.17%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 17%
+P0-Cluster HW active frequency: 702 MHz
+P0-Cluster HW active residency:   0.13% (702 MHz: .13% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P0-Cluster idle residency:  16.71%
+P0-Cluster down residency:  83.16%
+CPU 4 frequency: 1334 MHz
+CPU 4 active residency:   0.61% (702 MHz: .47% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .14%)
+CPU 4 idle residency:  16.70%
+CPU 4 down residency:  82.69%
+CPU 5 frequency: 1534 MHz
+CPU 5 active residency:   0.65% (702 MHz: .46% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .19%)
+CPU 5 idle residency:  16.70%
+CPU 5 down residency:  82.65%
+CPU 6 frequency: 872 MHz
+CPU 6 active residency:   0.48% (702 MHz: .45% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .03%)
+CPU 6 idle residency:  16.73%
+CPU 6 down residency:  82.79%
+
+P1-Cluster Online: 100%
+P1-Cluster HW active frequency: 3391 MHz
+P1-Cluster HW active residency:  37.00% (702 MHz: .22% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .05% 3360 MHz: .94% 3408 MHz:  36% 3504 MHz:   0%)
+P1-Cluster idle residency:  63.00%
+P1-Cluster down residency:   0.00%
+CPU 7 frequency: 3460 MHz
+CPU 7 active residency:  12.00% (702 MHz: .19% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:  12%)
+CPU 7 idle residency:  88.00%
+CPU 7 down residency:   0.00%
+CPU 8 frequency: 3208 MHz
+CPU 8 active residency:   1.24% (702 MHz: .13% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.1%)
+CPU 8 idle residency:  98.76%
+CPU 8 down residency:   0.00%
+CPU 9 frequency: 3489 MHz
+CPU 9 active residency:   1.67% (702 MHz: .01% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.7%)
+CPU 9 idle residency:  98.33%
+CPU 9 down residency:   0.00%
+
+CPU Power: 1277 mW
+GPU Power: 18401 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19677 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:54 2026 +0300) (505.99ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 933 MHz
+E-Cluster HW active residency: 100.00% (912 MHz:  99% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.4%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 935 MHz
+CPU 0 active residency:  89.75% (912 MHz:  88% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.4%)
+CPU 0 idle residency:  10.25%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 934 MHz
+CPU 1 active residency:  90.02% (912 MHz:  89% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.3%)
+CPU 1 idle residency:   9.98%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 935 MHz
+CPU 2 active residency:  89.69% (912 MHz:  88% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.4%)
+CPU 2 idle residency:  10.31%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 935 MHz
+CPU 3 active residency:  89.86% (912 MHz:  89% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.3%)
+CPU 3 idle residency:  10.14%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 5%
+P0-Cluster HW active frequency: 702 MHz
+P0-Cluster HW active residency:   0.14% (702 MHz: .14% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P0-Cluster idle residency:   4.02%
+P0-Cluster down residency:  95.83%
+CPU 4 frequency: 0 MHz
+CPU 4 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 4 idle residency:   4.02%
+CPU 4 down residency:  95.98%
+CPU 5 frequency: 0 MHz
+CPU 5 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 5 idle residency:   4.02%
+CPU 5 down residency:  95.98%
+CPU 6 frequency: 0 MHz
+CPU 6 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 6 idle residency:   4.02%
+CPU 6 down residency:  95.98%
+
+P1-Cluster Online: 100%
+P1-Cluster HW active frequency: 3390 MHz
+P1-Cluster HW active residency:  39.55% (702 MHz: .22% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .26% 3360 MHz: 1.4% 3408 MHz:  38% 3504 MHz:   0%)
+P1-Cluster idle residency:  60.45%
+P1-Cluster down residency:   0.00%
+CPU 7 frequency: 3459 MHz
+CPU 7 active residency:  15.34% (702 MHz: .24% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:  15%)
+CPU 7 idle residency:  84.66%
+CPU 7 down residency:   0.00%
+CPU 8 frequency: 3392 MHz
+CPU 8 active residency:   1.82% (702 MHz: .07% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.8%)
+CPU 8 idle residency:  98.18%
+CPU 8 down residency:   0.00%
+CPU 9 frequency: 3504 MHz
+CPU 9 active residency:   1.36% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.4%)
+CPU 9 idle residency:  98.64%
+CPU 9 down residency:   0.00%
+
+CPU Power: 1239 mW
+GPU Power: 18455 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19694 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:55 2026 +0300) (505.81ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 912 MHz
+E-Cluster HW active residency: 100.00% (912 MHz: 100% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 912 MHz
+CPU 0 active residency:  88.67% (912 MHz:  89% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 0 idle residency:  11.33%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 912 MHz
+CPU 1 active residency:  86.09% (912 MHz:  86% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 1 idle residency:  13.91%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 912 MHz
+CPU 2 active residency:  85.61% (912 MHz:  86% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 2 idle residency:  14.39%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 912 MHz
+CPU 3 active residency:  80.67% (912 MHz:  81% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 3 idle residency:  19.33%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 0%
+P0-Cluster HW active frequency: 0 MHz
+P0-Cluster HW active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P0-Cluster idle residency:   0.00%
+P0-Cluster down residency: 100.00%
+CPU 4 frequency: 0 MHz
+CPU 4 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 4 idle residency:   0.00%
+CPU 4 down residency: 100.00%
+CPU 5 frequency: 0 MHz
+CPU 5 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 5 idle residency:   0.00%
+CPU 5 down residency: 100.00%
+CPU 6 frequency: 0 MHz
+CPU 6 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 6 idle residency:   0.00%
+CPU 6 down residency: 100.00%
+
+P1-Cluster Online: 100%
+P1-Cluster HW active frequency: 3387 MHz
+P1-Cluster HW active residency:  36.13% (702 MHz: .27% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .01% 3360 MHz: 1.0% 3408 MHz:  35% 3504 MHz:   0%)
+P1-Cluster idle residency:  63.87%
+P1-Cluster down residency:   0.00%
+CPU 7 frequency: 3434 MHz
+CPU 7 active residency:  13.05% (702 MHz: .33% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:  13%)
+CPU 7 idle residency:  86.95%
+CPU 7 down residency:   0.00%
+CPU 8 frequency: 3331 MHz
+CPU 8 active residency:   0.69% (702 MHz: .04% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .64%)
+CPU 8 idle residency:  99.31%
+CPU 8 down residency:   0.00%
+CPU 9 frequency: 3504 MHz
+CPU 9 active residency:   0.95% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .95%)
+CPU 9 idle residency:  99.05%
+CPU 9 down residency:   0.00%
+
+CPU Power: 1155 mW
+GPU Power: 18638 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19792 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:56 2026 +0300) (505.84ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 930 MHz
+E-Cluster HW active residency: 100.00% (912 MHz:  98% 1284 MHz: 1.5% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .80%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 930 MHz
+CPU 0 active residency:  72.76% (912 MHz:  71% 1284 MHz: .91% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .63%)
+CPU 0 idle residency:  27.24%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 927 MHz
+CPU 1 active residency:  73.34% (912 MHz:  72% 1284 MHz: 1.0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .48%)
+CPU 1 idle residency:  26.66%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 935 MHz
+CPU 2 active residency:  69.44% (912 MHz:  68% 1284 MHz: 1.1% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .78%)
+CPU 2 idle residency:  30.56%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 924 MHz
+CPU 3 active residency:  72.01% (912 MHz:  70% 1284 MHz: 1.4% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .24%)
+CPU 3 idle residency:  27.99%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 4%
+P0-Cluster HW active frequency: 702 MHz
+P0-Cluster HW active residency:   0.19% (702 MHz: .19% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P0-Cluster idle residency:   3.97%
+P0-Cluster down residency:  95.84%
+CPU 4 frequency: 702 MHz
+CPU 4 active residency:   0.19% (702 MHz: .19% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 4 idle residency:   4.00%
+CPU 4 down residency:  95.81%
+CPU 5 frequency: 702 MHz
+CPU 5 active residency:   0.18% (702 MHz: .18% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 5 idle residency:   4.01%
+CPU 5 down residency:  95.81%
+CPU 6 frequency: 702 MHz
+CPU 6 active residency:   0.18% (702 MHz: .18% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 6 idle residency:   4.01%
+CPU 6 down residency:  95.81%
+
+P1-Cluster Online: 100%
+P1-Cluster HW active frequency: 3390 MHz
+P1-Cluster HW active residency:  39.56% (702 MHz: .23% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .10% 3360 MHz: 1.3% 3408 MHz:  38% 3504 MHz:   0%)
+P1-Cluster idle residency:  60.44%
+P1-Cluster down residency:   0.00%
+CPU 7 frequency: 3449 MHz
+CPU 7 active residency:  12.83% (702 MHz: .25% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:  13%)
+CPU 7 idle residency:  87.17%
+CPU 7 down residency:   0.00%
+CPU 8 frequency: 3369 MHz
+CPU 8 active residency:   1.67% (702 MHz: .08% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.6%)
+CPU 8 idle residency:  98.33%
+CPU 8 down residency:   0.00%
+CPU 9 frequency: 3459 MHz
+CPU 9 active residency:   1.12% (702 MHz: .02% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.1%)
+CPU 9 idle residency:  98.88%
+CPU 9 down residency:   0.00%
+
+CPU Power: 1162 mW
+GPU Power: 18658 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19820 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:56 2026 +0300) (505.76ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 923 MHz
+E-Cluster HW active residency: 100.00% (912 MHz:  98% 1284 MHz: 1.6% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .32%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 924 MHz
+CPU 0 active residency:  75.60% (912 MHz:  74% 1284 MHz: 1.1% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .32%)
+CPU 0 idle residency:  24.40%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 924 MHz
+CPU 1 active residency:  76.33% (912 MHz:  75% 1284 MHz: 1.2% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .32%)
+CPU 1 idle residency:  23.67%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 926 MHz
+CPU 2 active residency:  77.84% (912 MHz:  76% 1284 MHz: 1.6% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .32%)
+CPU 2 idle residency:  22.16%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 924 MHz
+CPU 3 active residency:  69.56% (912 MHz:  68% 1284 MHz: 1.0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .32%)
+CPU 3 idle residency:  30.44%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 1%
+P0-Cluster HW active frequency: 702 MHz
+P0-Cluster HW active residency:   0.05% (702 MHz: .05% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P0-Cluster idle residency:   0.89%
+P0-Cluster down residency:  99.07%
+CPU 4 frequency: 0 MHz
+CPU 4 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 4 idle residency:   0.90%
+CPU 4 down residency:  99.10%
+CPU 5 frequency: 0 MHz
+CPU 5 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 5 idle residency:   0.90%
+CPU 5 down residency:  99.10%
+CPU 6 frequency: 0 MHz
+CPU 6 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 6 idle residency:   0.90%
+CPU 6 down residency:  99.10%
+
+P1-Cluster Online: 100%
+P1-Cluster HW active frequency: 3394 MHz
+P1-Cluster HW active residency:  39.20% (702 MHz: .18% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .04% 3360 MHz: 1.1% 3408 MHz:  38% 3504 MHz:   0%)
+P1-Cluster idle residency:  60.80%
+P1-Cluster down residency:   0.00%
+CPU 7 frequency: 3463 MHz
+CPU 7 active residency:  12.53% (702 MHz: .19% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:  12%)
+CPU 7 idle residency:  87.47%
+CPU 7 down residency:   0.00%
+CPU 8 frequency: 3324 MHz
+CPU 8 active residency:   1.35% (702 MHz: .09% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.3%)
+CPU 8 idle residency:  98.65%
+CPU 8 down residency:   0.00%
+CPU 9 frequency: 3502 MHz
+CPU 9 active residency:   1.01% (702 MHz: .00% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.0%)
+CPU 9 idle residency:  98.99%
+CPU 9 down residency:   0.00%
+
+CPU Power: 1038 mW
+GPU Power: 18038 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19076 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:57 2026 +0300) (505.70ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 920 MHz
+E-Cluster HW active residency: 100.00% (912 MHz:  99% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .54%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 920 MHz
+CPU 0 active residency:  77.05% (912 MHz:  77% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .40%)
+CPU 0 idle residency:  22.95%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 917 MHz
+CPU 1 active residency:  77.87% (912 MHz:  78% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .25%)
+CPU 1 idle residency:  22.13%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 920 MHz
+CPU 2 active residency:  74.50% (912 MHz:  74% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .39%)
+CPU 2 idle residency:  25.50%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 920 MHz
+CPU 3 active residency:  75.37% (912 MHz:  75% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .38%)
+CPU 3 idle residency:  24.63%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 32%
+P0-Cluster HW active frequency: 3387 MHz
+P0-Cluster HW active residency:  16.14% (702 MHz: .12% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .02% 3360 MHz: .43% 3408 MHz:  16% 3504 MHz:   0%)
+P0-Cluster idle residency:  23.31%
+P0-Cluster down residency:  60.55%
+CPU 4 frequency: 3335 MHz
+CPU 4 active residency:   4.89% (702 MHz: .29% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 4.6%)
+CPU 4 idle residency:  26.66%
+CPU 4 down residency:  68.45%
+CPU 5 frequency: 2391 MHz
+CPU 5 active residency:   0.67% (702 MHz: .27% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .40%)
+CPU 5 idle residency:  30.88%
+CPU 5 down residency:  68.45%
+CPU 6 frequency: 1146 MHz
+CPU 6 active residency:   0.28% (702 MHz: .23% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .04%)
+CPU 6 idle residency:  31.27%
+CPU 6 down residency:  68.45%
+
+P1-Cluster Online: 69%
+P1-Cluster HW active frequency: 3383 MHz
+P1-Cluster HW active residency:  28.38% (702 MHz: .25% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .03% 3360 MHz: .66% 3408 MHz:  27% 3504 MHz:   0%)
+P1-Cluster idle residency:  47.59%
+P1-Cluster down residency:  24.03%
+CPU 7 frequency: 0 MHz
+CPU 7 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 7 idle residency:  66.81%
+CPU 7 down residency:  33.19%
+CPU 8 frequency: 0 MHz
+CPU 8 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 8 idle residency:  69.62%
+CPU 8 down residency:  30.38%
+CPU 9 frequency: 3504 MHz
+CPU 9 active residency:   0.51% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .51%)
+CPU 9 idle residency:  69.22%
+CPU 9 down residency:  30.27%
+
+CPU Power: 1183 mW
+GPU Power: 18337 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19519 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:57 2026 +0300) (505.80ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 946 MHz
+E-Cluster HW active residency: 100.00% (912 MHz:  97% 1284 MHz: .77% 1752 MHz: .38% 2004 MHz: .40% 2256 MHz:   0% 2424 MHz: 1.6%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 949 MHz
+CPU 0 active residency:  77.19% (912 MHz:  75% 1284 MHz: .47% 1752 MHz: .38% 2004 MHz: .33% 2256 MHz:   0% 2424 MHz: 1.3%)
+CPU 0 idle residency:  22.81%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 951 MHz
+CPU 1 active residency:  77.24% (912 MHz:  75% 1284 MHz: .44% 1752 MHz: .38% 2004 MHz: .29% 2256 MHz:   0% 2424 MHz: 1.5%)
+CPU 1 idle residency:  22.76%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 950 MHz
+CPU 2 active residency:  77.90% (912 MHz:  75% 1284 MHz: .77% 1752 MHz: .38% 2004 MHz: .40% 2256 MHz:   0% 2424 MHz: 1.2%)
+CPU 2 idle residency:  22.10%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 955 MHz
+CPU 3 active residency:  67.46% (912 MHz:  65% 1284 MHz: .63% 1752 MHz: .38% 2004 MHz: .40% 2256 MHz:   0% 2424 MHz: 1.3%)
+CPU 3 idle residency:  32.54%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 100%
+P0-Cluster HW active frequency: 3388 MHz
+P0-Cluster HW active residency:  36.17% (702 MHz: .25% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .04% 3360 MHz: .89% 3408 MHz:  35% 3504 MHz:   0%)
+P0-Cluster idle residency:  63.83%
+P0-Cluster down residency:   0.00%
+CPU 4 frequency: 3458 MHz
+CPU 4 active residency:  13.54% (702 MHz: .22% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:  13%)
+CPU 4 idle residency:  86.46%
+CPU 4 down residency:   0.00%
+CPU 5 frequency: 3204 MHz
+CPU 5 active residency:   0.76% (702 MHz: .08% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .68%)
+CPU 5 idle residency:  99.24%
+CPU 5 down residency:   0.00%
+CPU 6 frequency: 2579 MHz
+CPU 6 active residency:   0.17% (702 MHz: .06% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .12%)
+CPU 6 idle residency:  99.83%
+CPU 6 down residency:   0.00%
+
+P1-Cluster Online: 2%
+P1-Cluster HW active frequency: 702 MHz
+P1-Cluster HW active residency:   0.08% (702 MHz: .08% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P1-Cluster idle residency:   1.27%
+P1-Cluster down residency:  98.66%
+CPU 7 frequency: 0 MHz
+CPU 7 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 7 idle residency:   1.28%
+CPU 7 down residency:  98.72%
+CPU 8 frequency: 0 MHz
+CPU 8 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 8 idle residency:   1.28%
+CPU 8 down residency:  98.72%
+CPU 9 frequency: 0 MHz
+CPU 9 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 9 idle residency:   1.28%
+CPU 9 down residency:  98.72%
+
+CPU Power: 1147 mW
+GPU Power: 18715 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19861 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:58 2026 +0300) (505.71ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 912 MHz
+E-Cluster HW active residency: 100.00% (912 MHz: 100% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 912 MHz
+CPU 0 active residency:  69.65% (912 MHz:  70% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 0 idle residency:  30.35%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 912 MHz
+CPU 1 active residency:  63.55% (912 MHz:  64% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 1 idle residency:  36.45%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 912 MHz
+CPU 2 active residency:  69.32% (912 MHz:  69% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 2 idle residency:  30.68%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 912 MHz
+CPU 3 active residency:  61.42% (912 MHz:  61% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 3 idle residency:  38.58%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 100%
+P0-Cluster HW active frequency: 3387 MHz
+P0-Cluster HW active residency:  36.49% (702 MHz: .26% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .04% 3360 MHz: .99% 3408 MHz:  35% 3504 MHz:   0%)
+P0-Cluster idle residency:  63.51%
+P0-Cluster down residency:   0.00%
+CPU 4 frequency: 3448 MHz
+CPU 4 active residency:  12.86% (702 MHz: .26% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:  13%)
+CPU 4 idle residency:  87.14%
+CPU 4 down residency:   0.00%
+CPU 5 frequency: 3373 MHz
+CPU 5 active residency:   1.12% (702 MHz: .05% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.1%)
+CPU 5 idle residency:  98.88%
+CPU 5 down residency:   0.00%
+CPU 6 frequency: 3128 MHz
+CPU 6 active residency:   0.66% (702 MHz: .09% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .57%)
+CPU 6 idle residency:  99.34%
+CPU 6 down residency:   0.00%
+
+P1-Cluster Online: 0%
+P1-Cluster HW active frequency: 0 MHz
+P1-Cluster HW active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P1-Cluster idle residency:   0.00%
+P1-Cluster down residency: 100.00%
+CPU 7 frequency: 0 MHz
+CPU 7 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 7 idle residency:   0.00%
+CPU 7 down residency: 100.00%
+CPU 8 frequency: 0 MHz
+CPU 8 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 8 idle residency:   0.00%
+CPU 8 down residency: 100.00%
+CPU 9 frequency: 0 MHz
+CPU 9 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 9 idle residency:   0.00%
+CPU 9 down residency: 100.00%
+
+CPU Power: 995 mW
+GPU Power: 18574 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19569 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:58 2026 +0300) (505.86ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 918 MHz
+E-Cluster HW active residency: 100.00% (912 MHz:  98% 1284 MHz: 1.6% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+E-Cluster idle residency:   0.00%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 918 MHz
+CPU 0 active residency:  56.25% (912 MHz:  55% 1284 MHz: .91% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 0 idle residency:  43.75%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 916 MHz
+CPU 1 active residency:  54.15% (912 MHz:  54% 1284 MHz: .53% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 1 idle residency:  45.85%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 916 MHz
+CPU 2 active residency:  53.83% (912 MHz:  53% 1284 MHz: .62% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 2 idle residency:  46.17%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 919 MHz
+CPU 3 active residency:  45.59% (912 MHz:  45% 1284 MHz: .84% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 3 idle residency:  54.41%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 100%
+P0-Cluster HW active frequency: 3388 MHz
+P0-Cluster HW active residency:  38.02% (702 MHz: .26% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .04% 3360 MHz: 1.2% 3408 MHz:  36% 3504 MHz:   0%)
+P0-Cluster idle residency:  61.98%
+P0-Cluster down residency:   0.00%
+CPU 4 frequency: 3445 MHz
+CPU 4 active residency:  13.43% (702 MHz: .28% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:  13%)
+CPU 4 idle residency:  86.57%
+CPU 4 down residency:   0.00%
+CPU 5 frequency: 3338 MHz
+CPU 5 active residency:   1.51% (702 MHz: .09% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: 1.4%)
+CPU 5 idle residency:  98.49%
+CPU 5 down residency:   0.00%
+CPU 6 frequency: 3504 MHz
+CPU 6 active residency:   0.15% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .15%)
+CPU 6 idle residency:  99.85%
+CPU 6 down residency:   0.00%
+
+P1-Cluster Online: 0%
+P1-Cluster HW active frequency: 0 MHz
+P1-Cluster HW active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P1-Cluster idle residency:   0.00%
+P1-Cluster down residency: 100.00%
+CPU 7 frequency: 0 MHz
+CPU 7 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 7 idle residency:   0.00%
+CPU 7 down residency: 100.00%
+CPU 8 frequency: 0 MHz
+CPU 8 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 8 idle residency:   0.00%
+CPU 8 down residency: 100.00%
+CPU 9 frequency: 0 MHz
+CPU 9 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 9 idle residency:   0.00%
+CPU 9 down residency: 100.00%
+
+CPU Power: 923 mW
+GPU Power: 17944 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 18867 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:59 2026 +0300) (505.64ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 931 MHz
+E-Cluster HW active residency:  99.98% (912 MHz:  99% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: 1.2%)
+E-Cluster idle residency:   0.02%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 933 MHz
+CPU 0 active residency:  53.77% (912 MHz:  53% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .75%)
+CPU 0 idle residency:  46.23%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 935 MHz
+CPU 1 active residency:  46.23% (912 MHz:  46% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .69%)
+CPU 1 idle residency:  53.77%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 934 MHz
+CPU 2 active residency:  45.44% (912 MHz:  45% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .66%)
+CPU 2 idle residency:  54.56%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 932 MHz
+CPU 3 active residency:  31.76% (912 MHz:  31% 1284 MHz:   0% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz: .43%)
+CPU 3 idle residency:  68.24%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 100%
+P0-Cluster HW active frequency: 3269 MHz
+P0-Cluster HW active residency:  42.50% (702 MHz: .23% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz: 1.9% 2400 MHz: .04% 2568 MHz: .37% 2724 MHz:   0% 2868 MHz: 3.4% 3000 MHz:   0% 3132 MHz: 2.3% 3264 MHz: .07% 3360 MHz: 2.2% 3408 MHz:  32% 3504 MHz:   0%)
+P0-Cluster idle residency:  57.50%
+P0-Cluster down residency:   0.00%
+CPU 4 frequency: 3285 MHz
+CPU 4 active residency:  15.27% (702 MHz: .24% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz: 1.1% 2400 MHz: .01% 2568 MHz: .31% 2724 MHz:   0% 2868 MHz: 1.3% 3000 MHz:   0% 3132 MHz: .06% 3264 MHz:   0% 3360 MHz: .69% 3408 MHz:   0% 3504 MHz:  12%)
+CPU 4 idle residency:  84.73%
+CPU 4 down residency:   0.00%
+CPU 5 frequency: 3227 MHz
+CPU 5 active residency:   7.81% (702 MHz: .08% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz: .01% 2400 MHz: .03% 2568 MHz: .03% 2724 MHz:   0% 2868 MHz: 1.1% 3000 MHz:   0% 3132 MHz: 3.1% 3264 MHz:   0% 3360 MHz: .03% 3408 MHz:   0% 3504 MHz: 3.4%)
+CPU 5 idle residency:  92.19%
+CPU 5 down residency:   0.00%
+CPU 6 frequency: 3460 MHz
+CPU 6 active residency:   0.08% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz: .00% 3000 MHz:   0% 3132 MHz: .01% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .07%)
+CPU 6 idle residency:  99.92%
+CPU 6 down residency:   0.00%
+
+P1-Cluster Online: 0%
+P1-Cluster HW active frequency: 0 MHz
+P1-Cluster HW active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P1-Cluster idle residency:   0.00%
+P1-Cluster down residency: 100.00%
+CPU 7 frequency: 0 MHz
+CPU 7 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 7 idle residency:   0.00%
+CPU 7 down residency: 100.00%
+CPU 8 frequency: 0 MHz
+CPU 8 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 8 idle residency:   0.00%
+CPU 8 down residency: 100.00%
+CPU 9 frequency: 0 MHz
+CPU 9 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 9 idle residency:   0.00%
+CPU 9 down residency: 100.00%
+
+CPU Power: 1121 mW
+GPU Power: 18699 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 19820 mW
+
+
+*** Sampled system activity (Tue Dec  8 01:36:59 2026 +0300) (505.88ms elapsed) ***
+
+
+**** Processor usage ****
+
+E-Cluster Online: 100%
+E-Cluster HW active frequency: 935 MHz
+E-Cluster HW active residency:  58.29% (912 MHz:  55% 1284 MHz: 3.6% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+E-Cluster idle residency:  41.71%
+E-Cluster down residency:   0.00%
+CPU 0 frequency: 938 MHz
+CPU 0 active residency:  17.27% (912 MHz:  16% 1284 MHz: 1.2% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 0 idle residency:  82.73%
+CPU 0 down residency:   0.00%
+CPU 1 frequency: 941 MHz
+CPU 1 active residency:  11.75% (912 MHz:  11% 1284 MHz: .91% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 1 idle residency:  88.25%
+CPU 1 down residency:   0.00%
+CPU 2 frequency: 936 MHz
+CPU 2 active residency:  11.12% (912 MHz:  10% 1284 MHz: .72% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 2 idle residency:  88.88%
+CPU 2 down residency:   0.00%
+CPU 3 frequency: 933 MHz
+CPU 3 active residency:   6.70% (912 MHz: 6.3% 1284 MHz: .38% 1752 MHz:   0% 2004 MHz:   0% 2256 MHz:   0% 2424 MHz:   0%)
+CPU 3 idle residency:  93.30%
+CPU 3 down residency:   0.00%
+
+P0-Cluster Online: 100%
+P0-Cluster HW active frequency: 3394 MHz
+P0-Cluster HW active residency:  39.05% (702 MHz: .19% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz: .03% 3360 MHz: .85% 3408 MHz:  38% 3504 MHz:   0%)
+P0-Cluster idle residency:  60.95%
+P0-Cluster down residency:   0.00%
+CPU 4 frequency: 3468 MHz
+CPU 4 active residency:  13.46% (702 MHz: .17% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:  13%)
+CPU 4 idle residency:  86.54%
+CPU 4 down residency:   0.00%
+CPU 5 frequency: 3175 MHz
+CPU 5 active residency:   0.89% (702 MHz: .10% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .79%)
+CPU 5 idle residency:  99.11%
+CPU 5 down residency:   0.00%
+CPU 6 frequency: 3504 MHz
+CPU 6 active residency:   0.49% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz: .49%)
+CPU 6 idle residency:  99.51%
+CPU 6 down residency:   0.00%
+
+P1-Cluster Online: 0%
+P1-Cluster HW active frequency: 0 MHz
+P1-Cluster HW active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+P1-Cluster idle residency:   0.00%
+P1-Cluster down residency: 100.00%
+CPU 7 frequency: 0 MHz
+CPU 7 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 7 idle residency:   0.00%
+CPU 7 down residency: 100.00%
+CPU 8 frequency: 0 MHz
+CPU 8 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 8 idle residency:   0.00%
+CPU 8 down residency: 100.00%
+CPU 9 frequency: 0 MHz
+CPU 9 active residency:   0.00% (702 MHz:   0% 948 MHz:   0% 1188 MHz:   0% 1452 MHz:   0% 1704 MHz:   0% 1968 MHz:   0% 2208 MHz:   0% 2400 MHz:   0% 2568 MHz:   0% 2724 MHz:   0% 2868 MHz:   0% 3000 MHz:   0% 3132 MHz:   0% 3264 MHz:   0% 3360 MHz:   0% 3408 MHz:   0% 3504 MHz:   0%)
+CPU 9 idle residency:   0.00%
+CPU 9 down residency: 100.00%
+
+CPU Power: 765 mW
+GPU Power: 18129 mW
+ANE Power: 0 mW
+Combined Power (CPU + GPU + ANE): 18894 mW

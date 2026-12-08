@@ -1,0 +1,19 @@
+\begin{table}
+\caption{Validation Inference Computational Costs}
+\label{tab:table_05_inference_costs}
+\begin{tabular}{lllllll}
+\toprule
+Model & N & Time (s) & Time/sample (ms) & Energy (J) & Peak RSS (GiB) & Peak MPS (GiB) \\
+\midrule
+DistilBERT & 1000 & 6.97 $\pm$ 0.12 & 6.97 $\pm$ 0.12 & 133.37 $\pm$ 12.02 & 0.514 $\pm$ 0.109 & 0.250 $\pm$ 0.000 \\
+DistilBERT & 2500 & 6.92 $\pm$ 0.01 & 6.92 $\pm$ 0.01 & 127.37 $\pm$ 0.92 & 0.564 $\pm$ 0.020 & 0.250 $\pm$ 0.000 \\
+DistilBERT & 5000 & 6.85 $\pm$ 0.06 & 6.85 $\pm$ 0.06 & 138.86 $\pm$ 8.55 & 0.406 $\pm$ 0.083 & 0.250 $\pm$ 0.000 \\
+BERT & 1000 & 12.91 $\pm$ 0.04 & 12.91 $\pm$ 0.04 & 275.71 $\pm$ 1.98 & 0.338 $\pm$ 0.175 & 0.408 $\pm$ 0.000 \\
+BERT & 2500 & 12.99 $\pm$ 0.30 & 12.99 $\pm$ 0.30 & 288.43 $\pm$ 8.74 & 0.219 $\pm$ 0.115 & 0.408 $\pm$ 0.000 \\
+BERT & 5000 & 14.51 $\pm$ 3.46 & 14.51 $\pm$ 3.46 & 270.52 $\pm$ 10.73 & 0.141 $\pm$ 0.046 & 0.408 $\pm$ 0.000 \\
+RoBERTa & 1000 & 12.86 $\pm$ 0.01 & 12.86 $\pm$ 0.01 & 276.25 $\pm$ 1.93 & 0.412 $\pm$ 0.145 & 0.465 $\pm$ 0.000 \\
+RoBERTa & 2500 & 12.88 $\pm$ 0.09 & 12.88 $\pm$ 0.09 & 281.30 $\pm$ 8.02 & 0.283 $\pm$ 0.036 & 0.465 $\pm$ 0.000 \\
+RoBERTa & 5000 & 12.96 $\pm$ 0.08 & 12.96 $\pm$ 0.08 & 269.49 $\pm$ 3.26 & 0.245 $\pm$ 0.193 & 0.465 $\pm$ 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

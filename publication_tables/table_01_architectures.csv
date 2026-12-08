@@ -1,0 +1,4 @@
+Model,Layers,Hidden dimension,Attention heads,Parameters (M)
+DistilBERT,6,768,12,66.96
+BERT,12,768,12,109.48
+RoBERTa,12,768,12,124.65

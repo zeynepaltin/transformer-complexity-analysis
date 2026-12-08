@@ -1,0 +1,4 @@
+model_key,train_size,true_negative,false_positive,false_negative,true_positive
+bert,2500,2324,176,189,2311
+distilbert,5000,2192,308,128,2372
+roberta,2500,2359,141,175,2325

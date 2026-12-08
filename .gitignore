@@ -1,0 +1,58 @@
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Model checkpoints
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Old experiment archives
+archive_27_runs/
+original_experiment_archive/
+superseded_runs/
+reconstruction_results/
+test_results_3seeds/
+
+# Archive files
+*.zip
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Generated datasets
+/amazon_balanced_6000.csv
+/train.csv
+/train_1000.csv
+/train_2500.csv
+/train_5000.csv
+/validation.csv
+/test.csv
+
+# Pilot experiment outputs
+/*pilot_results.csv
+/power_test.txt
+/power_test_results.csv
+/integration_test.txt
+/monitor_test.txt
+
+# Previous manuscript
+/CSE303_Transformer_Final_Rev2.docx
+
+# Local backup files
+*_backup.py

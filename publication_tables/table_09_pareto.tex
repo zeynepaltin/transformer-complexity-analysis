@@ -1,0 +1,19 @@
+\begin{table}
+\caption{Pareto Efficiency of Model Configurations}
+\label{tab:table_09_pareto}
+\begin{tabular}{llllllll}
+\toprule
+Model & N & Macro F1 (\%) & Energy (J) & Time (s) & Energy efficient & Time efficient & Multi-cost efficient \\
+\midrule
+DistilBERT & 1000 & 91.14 & 1086.5 & 56.90 & Yes & Yes & Yes \\
+DistilBERT & 2500 & 92.19 & 2629.9 & 139.25 & No & No & Yes \\
+DistilBERT & 5000 & 92.37 & 5526.8 & 278.89 & No & No & Yes \\
+BERT & 1000 & 91.22 & 2085.1 & 103.78 & Yes & Yes & Yes \\
+BERT & 2500 & 93.24 & 5335.4 & 258.78 & No & Yes & Yes \\
+BERT & 5000 & 92.93 & 10462.2 & 613.16 & No & No & No \\
+RoBERTa & 1000 & 93.19 & 2104.1 & 106.64 & Yes & Yes & Yes \\
+RoBERTa & 2500 & 94.36 & 5332.5 & 266.76 & Yes & Yes & Yes \\
+RoBERTa & 5000 & 92.69 & 10708.7 & 531.04 & No & No & No \\
+\bottomrule
+\end{tabular}
+\end{table}
